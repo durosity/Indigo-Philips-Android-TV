@@ -1,0 +1,153 @@
+<?xml version="1.0"?>
+<Actions>
+	<!-- Power Control -->
+	<Action id="powerOn" deviceFilter="self.philipsAndroidTV">
+		<Name>Power On</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	<Action id="powerOff" deviceFilter="self.philipsAndroidTV">
+		<Name>Power Off (Standby)</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	
+	<!-- Volume Control -->
+	<Action id="setVolume" deviceFilter="self.philipsAndroidTV">
+		<Name>Set Volume</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+		<ConfigUI>
+			<Field id="volume" type="textfield" defaultValue="10">
+				<Label>Volume (0-60):</Label>
+			</Field>
+		</ConfigUI>
+	</Action>
+	<Action id="volumeUp" deviceFilter="self.philipsAndroidTV">
+		<Name>Volume Up</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	<Action id="volumeDown" deviceFilter="self.philipsAndroidTV">
+		<Name>Volume Down</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	<Action id="mute" deviceFilter="self.philipsAndroidTV">
+		<Name>Mute</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	<Action id="unmute" deviceFilter="self.philipsAndroidTV">
+		<Name>Unmute</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	
+	<!-- Input Keys -->
+	<Action id="sendKey" deviceFilter="self.philipsAndroidTV">
+		<Name>Send Remote Key</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+		<ConfigUI>
+			<Field id="key" type="menu" defaultValue="Home">
+				<Label>Key:</Label>
+				<List>
+					<Option value="Standby">Standby</Option>
+					<Option value="Back">Back</Option>
+					<Option value="Find">Find</Option>
+					<Option value="RedColour">Red</Option>
+					<Option value="GreenColour">Green</Option>
+					<Option value="YellowColour">Yellow</Option>
+					<Option value="BlueColour">Blue</Option>
+					<Option value="Home">Home</Option>
+					<Option value="VolumeUp">Volume Up</Option>
+					<Option value="VolumeDown">Volume Down</Option>
+					<Option value="Mute">Mute</Option>
+					<Option value="Options">Options</Option>
+					<Option value="Dot">Dot</Option>
+					<Option value="Digit0">0</Option>
+					<Option value="Digit1">1</Option>
+					<Option value="Digit2">2</Option>
+					<Option value="Digit3">3</Option>
+					<Option value="Digit4">4</Option>
+					<Option value="Digit5">5</Option>
+					<Option value="Digit6">6</Option>
+					<Option value="Digit7">7</Option>
+					<Option value="Digit8">8</Option>
+					<Option value="Digit9">9</Option>
+					<Option value="Info">Info</Option>
+					<Option value="CursorUp">Cursor Up</Option>
+					<Option value="CursorDown">Cursor Down</Option>
+					<Option value="CursorLeft">Cursor Left</Option>
+					<Option value="CursorRight">Cursor Right</Option>
+					<Option value="Confirm">Confirm (OK)</Option>
+					<Option value="Next">Next</Option>
+					<Option value="Previous">Previous</Option>
+					<Option value="Adjust">Adjust</Option>
+					<Option value="WatchTV">Watch TV</Option>
+					<Option value="Viewmode">View Mode</Option>
+					<Option value="Teletext">Teletext</Option>
+					<Option value="Subtitle">Subtitle</Option>
+					<Option value="ChannelStepUp">Channel Up</Option>
+					<Option value="ChannelStepDown">Channel Down</Option>
+					<Option value="Source">Source</Option>
+					<Option value="AmbilightOnOff">Ambilight On/Off</Option>
+					<Option value="PlayPause">Play/Pause</Option>
+					<Option value="Pause">Pause</Option>
+					<Option value="FastForward">Fast Forward</Option>
+					<Option value="Stop">Stop</Option>
+					<Option value="Rewind">Rewind</Option>
+					<Option value="Record">Record</Option>
+					<Option value="Online">Online</Option>
+				</List>
+			</Field>
+		</ConfigUI>
+	</Action>
+	
+	<!-- Ambilight Control -->
+	<Action id="ambilightOn" deviceFilter="self.philipsAndroidTV">
+		<Name>Ambilight On</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	<Action id="ambilightOff" deviceFilter="self.philipsAndroidTV">
+		<Name>Ambilight Off</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+	</Action>
+	<Action id="setAmbilightMode" deviceFilter="self.philipsAndroidTV">
+		<Name>Set Ambilight Mode</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+		<ConfigUI>
+			<Field id="mode" type="menu" defaultValue="internal">
+				<Label>Mode:</Label>
+				<List>
+					<Option value="internal">Internal</Option>
+					<Option value="manual">Manual</Option>
+					<Option value="expert">Expert</Option>
+				</List>
+			</Field>
+		</ConfigUI>
+	</Action>
+	<Action id="setAmbilightColor" deviceFilter="self.philipsAndroidTV">
+		<Name>Set Ambilight Color</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+		<ConfigUI>
+			<Field id="red" type="textfield" defaultValue="255">
+				<Label>Red (0-255):</Label>
+			</Field>
+			<Field id="green" type="textfield" defaultValue="255">
+				<Label>Green (0-255):</Label>
+			</Field>
+			<Field id="blue" type="textfield" defaultValue="255">
+				<Label>Blue (0-255):</Label>
+			</Field>
+		</ConfigUI>
+	</Action>
+	
+	<!-- App Launch -->
+	<Action id="launchApp" deviceFilter="self.philipsAndroidTV">
+		<Name>Launch App</Name>
+		<CallbackMethod>actionControlDevice</CallbackMethod>
+		<ConfigUI>
+			<Field id="appId" type="textfield" defaultValue="">
+				<Label>App ID:</Label>
+			</Field>
+			<Field id="appIntent" type="textfield" defaultValue="">
+				<Label>App Intent (optional):</Label>
+			</Field>
+		</ConfigUI>
+	</Action>
+	
+</Actions>

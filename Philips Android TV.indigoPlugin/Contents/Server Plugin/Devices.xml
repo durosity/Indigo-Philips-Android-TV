@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<Devices>
+	<Device type="relay" id="philipsAndroidTV">
+		<Name>Philips Android TV</Name>
+		<ConfigUI>
+			<Field id="pairingInstructions" type="label" fontSize="regular" fontColor="blue">
+				<Label>═══ FIRST TIME SETUP ═══
+1. Enter IP address and port below
+2. Click "Start Pairing" - TV will show PIN
+3. Enter PIN and click "Complete Pairing"
+4. Credentials will auto-fill if successful
+5. Click Save to finish
+═════════════════════════</Label>
+			</Field>
+			<Field id="separator0" type="separator"/>
+			
+			<Field id="address" type="textfield" defaultValue="">
+				<Label>IP Address:</Label>
+			</Field>
+			<Field id="port" type="textfield" defaultValue="1926">
+				<Label>Port:</Label>
+			</Field>
+			
+			<Field id="separator1" type="separator"/>
+			
+			<Field id="startPairButton" type="button">
+				<Label/>
+				<Title>Start Pairing (TV will show PIN)</Title>
+				<CallbackMethod>startPairing</CallbackMethod>
+			</Field>
+			
+			<Field id="pinCode" type="textfield" defaultValue="">
+				<Label>PIN Code (from TV):</Label>
+			</Field>
+			
+			<Field id="completePairButton" type="button">
+				<Label/>
+				<Title>Complete Pairing with PIN</Title>
+				<CallbackMethod>completePairing</CallbackMethod>
+			</Field>
+			
+			<Field id="separator2" type="separator"/>
+			
+			<Field id="username" type="textfield" defaultValue="">
+				<Label>Username (auto-filled after pairing):</Label>
+			</Field>
+			<Field id="password" type="textfield" defaultValue="">
+				<Label>Password (auto-filled after pairing):</Label>
+			</Field>
+			
+			<Field id="separator3" type="separator"/>
+			
+			<Field id="apiVersion" type="menu" defaultValue="6">
+				<Label>API Version:</Label>
+				<List>
+					<Option value="1">1</Option>
+					<Option value="5">5</Option>
+					<Option value="6">6 (2016+ TVs)</Option>
+				</List>
+			</Field>
+			<Field id="updateInterval" type="textfield" defaultValue="30">
+				<Label>Update Interval (seconds):</Label>
+			</Field>
+		</ConfigUI>
+		<States>
+			<State id="powerState">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Power State (Text)</TriggerLabel>
+				<ControlPageLabel>Power State</ControlPageLabel>
+			</State>
+			<State id="volume">
+				<ValueType>Integer</ValueType>
+				<TriggerLabel>Volume</TriggerLabel>
+				<ControlPageLabel>Volume</ControlPageLabel>
+			</State>
+			<State id="muted">
+				<ValueType boolType="OnOff">Boolean</ValueType>
+				<TriggerLabel>Muted</TriggerLabel>
+				<ControlPageLabel>Muted</ControlPageLabel>
+			</State>
+			<State id="currentApp">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Current App</TriggerLabel>
+				<ControlPageLabel>Current App</ControlPageLabel>
+			</State>
+			<State id="currentSource">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Current Source/Input</TriggerLabel>
+				<ControlPageLabel>Source</ControlPageLabel>
+			</State>
+			<State id="currentChannel">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Current Channel</TriggerLabel>
+				<ControlPageLabel>Channel</ControlPageLabel>
+			</State>
+			<State id="ambilightPower">
+				<ValueType boolType="OnOff">Boolean</ValueType>
+				<TriggerLabel>Ambilight Power</TriggerLabel>
+				<ControlPageLabel>Ambilight Power</ControlPageLabel>
+			</State>
+			<State id="ambilightMode">
+				<ValueType>String</ValueType>
+				<TriggerLabel>Ambilight Mode</TriggerLabel>
+				<ControlPageLabel>Ambilight Mode</ControlPageLabel>
+			</State>
+		</States>
+		<UiDisplayStateId>powerState</UiDisplayStateId>
+	</Device>
+</Devices>
